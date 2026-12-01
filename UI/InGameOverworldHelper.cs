@@ -633,7 +633,7 @@ namespace Celeste.Mod.CollabUtils2.UI {
         private static bool ShouldModChapterPanelSwap(OuiChapterPanel self)
             => Engine.Scene == overworldWrapper?.Scene && (gymSubmenuSelected(self)
                 || Dialog.Has(collabInGameForcedArea.Name + "_collabcredits")
-                || Dialog.Has(collabInGameForcedArea.Name + AreaModeToSuffix(self.Area.Mode) + "_collabcredits") 
+                || Dialog.Has(collabInGameForcedArea.Name + AreaModeToSuffix(self.Area.Mode) + "_collabcredits")
                 || Dialog.Has(collabInGameForcedArea.Name + "_collabcreditstags")
                 || Dialog.Has(collabInGameForcedArea.Name + AreaModeToSuffix(self.Area.Mode) + "_collabcreditstags")
                 || CollabModule.Instance.SaveData.SessionsPerLevel.ContainsKey(self.Area.SID));
@@ -655,7 +655,7 @@ namespace Celeste.Mod.CollabUtils2.UI {
                 string creditsLine = Dialog.Has(areaNameSuffixed + "_collabcredits")
                     ? areaNameSuffixed + "_collabcredits"
                     : areaName + "_collabcredits";
-                
+
                 panelCollabCredits = FancyText.Parse(Dialog.Get(creditsLine).Replace("{break}", "{n}"), int.MaxValue, int.MaxValue, defaultColor: Color.Black);
 
                 if (Dialog.Has(areaNameSuffixed + "_collabcreditstags")) {
@@ -882,8 +882,8 @@ namespace Celeste.Mod.CollabUtils2.UI {
                 return;
             }
 
-            bool hasCredits =
-                Dialog.Has(collabInGameForcedArea.Name + "_collabcredits");
+            bool hasCredits = Dialog.Has(collabInGameForcedArea.Name + "_collabcredits")
+                || Dialog.Has(collabInGameForcedArea.Name + AreaModeToSuffix(self.Area.Mode) + "_collabcredits");
 
             // panel height is 730 pixels when completely open, or 450 if there are only tags.
             // Tags should fade out quicker than text, because they are near the bottom of the panel, and it looks bad more quickly when the panel closes.
