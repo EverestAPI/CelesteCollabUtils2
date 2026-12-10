@@ -7,7 +7,8 @@ trigger.placements = {
         data = {
             levelset = "Celeste",
             showOnlyDiscovered = false,
-            vanillaJournal = false
+            vanillaJournal = false,
+            interactFlag = ""
         }
     }
 }

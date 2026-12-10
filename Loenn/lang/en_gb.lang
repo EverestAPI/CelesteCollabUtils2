@@ -69,6 +69,7 @@ triggers.CollabUtils2/JournalTrigger.placements.name.default=Journal
 triggers.CollabUtils2/JournalTrigger.attributes.description.levelset=The levelset for which the journal will be opened with the trigger.
 triggers.CollabUtils2/JournalTrigger.attributes.description.showOnlyDiscovered=If checked, the journal will hide maps with a play time of 0, to only show those the player has found in the lobby.
 triggers.CollabUtils2/JournalTrigger.attributes.description.vanillaJournal=If checked, the journal will use the same format as vanilla, instead of the custom one used for collabs.
+triggers.CollabUtils2/JournalTrigger.attributes.description.interactFlag=The flag that determines if the trigger is interactable.
 
 # Mini Heart Door Unlock Cutscene Trigger
 triggers.CollabUtils2/MiniHeartDoorUnlockCutsceneTrigger.placements.name.default=Mini Heart Door Unlock Cutscene
